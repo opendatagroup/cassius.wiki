@@ -1,0 +1,12 @@
+#summary Cassius Revision History
+#labels Featured
+
+= Cassius Revision History =
+
+   * *Cassius 0.1.0.4 [http://cassius.googlecode.com/files/cassius_0_1_0_4.tgz tgz] [http://cassius.googlecode.com/files/cassius_0_1_0_4.zip zip]* _(better error message)_ more appropriate handling of missing Augustus dependency (for `inspect/InspectTable` only)
+   * *Cassius 0.1.0.3 [http://cassius.googlecode.com/files/cassius_0_1_0_3.tgz tgz] [http://cassius.googlecode.com/files/cassius_0_1_0_3.zip zip]* _(miscellaneous bug-fixes)_ fixed various problems encountered in regular use
+   * *Cassius 0.1.0.2 [http://cassius.googlecode.com/files/cassius_0_1_0_2.tgz tgz] [http://cassius.googlecode.com/files/cassius_0_1_0_2.zip zip]* _(tiny patch)_ fixed a problem in which `InspectTable.timeseries` sent the same argument to the `TimeSeries` constructor twice
+   * *Cassius 0.1.0.1 [http://cassius.googlecode.com/files/cassius_0_1_0_1.tgz tgz] [http://cassius.googlecode.com/files/cassius_0_1_0_1.zip zip]* _(miscellaneous bug-fixes)_ fixed various problems encountered while writing documentation
+   * *Cassius 0.1.0.0 [http://cassius.googlecode.com/files/cassius_0_1_0_0.tgz tgz] [http://cassius.googlecode.com/files/cassius_0_1_0_0.zip zip]* _(first version)_ enough has been documented to be useful, though a few features need to be implemented (see documentation)
+
+[http://code.google.com/p/cassius/downloads/list?q=label%3ACassius  Downloads page]
